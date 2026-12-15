@@ -90,8 +90,8 @@
 | `/blog/nvidia-xavier-nx/` | none: 404 search on myzhar.tech |
 | `/blog/officine-robotiche-2015-is-ready-to-start/` | `/events/2015/officine-robotiche-2015/` |
 | `/blog/pid-tuner-v0-1-available/` | none: 404 search on myzhar.tech |
-| `/blog/power-distribution-board-sent-pcb-service/` | none: 404 search on myzhar.tech |
-| `/blog/power-distribution-filtering-board-ready-work/` | none: 404 search on myzhar.tech |
+| `/blog/power-distribution-board-sent-pcb-service/` | `/projects/myzharbot/myzharbot-v1/#from-perfboard-to-pcb` |
+| `/blog/power-distribution-filtering-board-ready-work/` | `/projects/myzharbot/myzharbot-v1/#from-perfboard-to-pcb` |
 | `/blog/ready-maker-faire-european-edition-2014/` | `/events/2014/maker-faire-rome-2014/` |
 | `/blog/review-see3cam_cu30-3-4-mp-low-light-usb-camera-board-color/` | none: 404 search on myzhar.tech |
 | `/blog/road-to-myzharbot-v4/` | `/projects/myzharbot/myzharbot-v4/` |
@@ -119,7 +119,7 @@
 | `/blog/the-myzharbot-project/electronics/` | `/projects/myzharbot/` |
 | `/blog/the-myzharbot-project/electronics/howto-hacking-jetson-tx1-power-connector/` | `/projects/myzharbot/myzharbot-v4/#a-robust-power-connection-for-the-jetson-tx1` |
 | `/blog/the-myzharbot-project/electronics/howto-update-the-firmware-of-the-unavrobocontroller-board/` | `/projects/myzharbot/` |
-| `/blog/the-myzharbot-project/electronics/power-distribution-board-v1-0/` | `/projects/myzharbot/` |
+| `/blog/the-myzharbot-project/electronics/power-distribution-board-v1-0/` | `/projects/myzharbot/myzharbot-v1/#from-perfboard-to-pcb` |
 | `/blog/the-myzharbot-project/electronics/ultrasonic-sensor-using-stm32-microcontrollers/` | `/tutorials/electronics/ultrasonic-bumper-board/` |
 | `/blog/the-myzharbot-project/mechanics/` | `/projects/myzharbot/myzharbot-v3/#how-it-was-built` |
 | `/blog/the-myzharbot-project/mechanics/myzharbot-v3-1-3d-printes-asus-xtion-pro-support/` | `/projects/myzharbot/myzharbot-v3/#seeing-in-3d` |

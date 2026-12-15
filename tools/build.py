@@ -17,10 +17,12 @@ def target(key):
 # Same lookup in the browser, so attachment, tag and unknown URLs (404.html) work too.
 JS = """(function () {
   var M = %s;
+  var ROOT = %s;
   var old = location.pathname;
   var key = old.replace(/^\\/blog\\/?/, '').replace(/\\/+$/, '');
   if (old === '/' || old === '/index.html') key = '';
   else if (!/^\\/blog(\\/|$)/.test(old)) key = null;
+  var top = old.replace(/^\\/+|\\/+$/g, '');
   var to = null;
   if (key !== null) {
     var parts = key ? key.split('/') : [];
@@ -31,6 +33,7 @@ JS = """(function () {
       parts.pop();
     }
   }
+  if (key === null && Object.prototype.hasOwnProperty.call(ROOT, top)) to = ROOT[top];
   // No related page: keep the old path, so the myzhar.tech 404 page searches for its words
   var dest = 'https://myzhar.tech' + (to !== null ? to : old);
   var done = false;
@@ -56,7 +59,7 @@ JS = """(function () {
   document.head.appendChild(s);
   setTimeout(go, 1500);
 })();
-""" % json.dumps(M, sort_keys=True)
+""" % (json.dumps(M, sort_keys=True), json.dumps(ROOT, sort_keys=True))
 open(os.path.join(OUT, "redirect.js"), "w").write(JS)
 
 def page(dest, noindex=True):
