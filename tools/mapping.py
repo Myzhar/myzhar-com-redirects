@@ -89,3 +89,18 @@ M["the-myzharbot-project/mechanics/myzharbot-v3-1-chassis-and-tracks"] = V3 + "#
 M["the-myzharbot-project/mechanics/myzharbot-v3-1-chassis-mechanical-drawings"] = V3 + "#how-it-was-built"
 for y in range(2012, 2021): M[str(y)] = "/posts/"
 M["author"] = "/about/"
+# Power Distribution board (v1.0 PCB, described on the MyzharBot v1 page)
+PWR = V1 + "#from-perfboard-to-pcb"
+M["the-myzharbot-project/electronics/power-distribution-board-v1-0"] = PWR
+M["electronics/power-distribution-board-v1-0"] = PWR
+M["power-distribution-board-sent-pcb-service"] = PWR
+M["power-distribution-filtering-board-ready-work"] = PWR
+# Old category paths without the "the-myzharbot-project/" prefix
+M["electronics"] = MB
+M["mechanics"] = V3 + "#how-it-was-built"
+M["software"] = MB
+
+# Old addresses outside /blog/ whose page exists on myzhar.tech under the same name
+ROOT = {"about": "/about/", "projects": "/projects/", "tutorials": "/tutorials/",
+        "events": "/events/", "contact": "/contact/", "contacts": "/contact/",
+        "privacy": "/privacy/", "posts": "/posts/", "tags": "/tags/", "categories": "/categories/"}
