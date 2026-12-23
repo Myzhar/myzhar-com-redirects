@@ -8,9 +8,9 @@
 | `/blog/a-new-image-gallery-about-myzharbot-3d-rendering/` | `/projects/myzharbot/myzharbot-v3/` |
 | `/blog/a-surprising-email-from-technofunding/` | `/projects/myzharbot/myzharbot-v2/` |
 | `/blog/a-talk-about-myzharbot-at-robobusiness-2015-in-milan/` | `/events/2015/robobusiness-2015/` |
-| `/blog/added-guide-compile-openni2-nvidia-jetson-tk1/` | none: 404 search on myzhar.tech |
-| `/blog/added-mechanics-section/` | none: 404 search on myzhar.tech |
-| `/blog/added-the-electronics-section/` | none: 404 search on myzhar.tech |
+| `/blog/added-guide-compile-openni2-nvidia-jetson-tk1/` | `/projects/myzharbot/myzharbot-v3/#seeing-in-3d` |
+| `/blog/added-mechanics-section/` | `/projects/myzharbot/myzharbot-v3/#how-it-was-built` |
+| `/blog/added-the-electronics-section/` | `/tutorials/electronics/` |
 | `/blog/android-development-has-started/` | none: 404 search on myzhar.tech |
 | `/blog/another-brain-myzharbot/` | none: 404 search on myzhar.tech |
 | `/blog/asus-xtion-pro-added-ros-nvidia-jetson-tk1/` | `/projects/myzharbot/myzharbot-v3/#seeing-in-3d` |
@@ -56,7 +56,7 @@
 | `/blog/myzharbot-at-gtc2015-on-the-taiwanese-tv/` | `/events/2015/gtc-2015/` |
 | `/blog/myzharbot-at-gtc2015-thanks-to-nvidia/` | `/events/2015/gtc-2015/` |
 | `/blog/myzharbot-at-robobusiness-2015/` | `/events/2015/robobusiness-2015/` |
-| `/blog/myzharbot-chosen-inemo-challenge/` | none: 404 search on myzhar.tech |
+| `/blog/myzharbot-chosen-inemo-challenge/` | `/projects/myzharbot/myzharbot-v3/#the-imu-inemo-challenge` |
 | `/blog/myzharbot-got-eye-robotgui-got-video/` | `/projects/myzharbot/myzharbot-v2/` |
 | `/blog/myzharbot-is-flying-to-san-jose-to-meet-nvidia/` | `/events/2015/gtc-2015/` |
 | `/blog/myzharbot-is-getting-ears/` | none: 404 search on myzhar.tech |
@@ -82,7 +82,7 @@
 | `/blog/new-tutorial-exponential-weighted-average/` | `/tutorials/electronics/exponential-weighted-average/` |
 | `/blog/new-video-myzharbot-ros-available/` | none: 404 search on myzhar.tech |
 | `/blog/new-video-teleoperation-using-ros-rviz-interactive-marker-twist-server/` | none: 404 search on myzhar.tech |
-| `/blog/nvidia-jetson-orin-nano/` | none: 404 search on myzhar.tech |
+| `/blog/nvidia-jetson-orin-nano/` | `/posts/jetson_orin_nano_2_announced/` |
 | `/blog/nvidia-jetson-tk1-happy-inside-sandwich/` | `/projects/myzharbot/myzharbot-v3/` |
 | `/blog/nvidia-jetson-tx1-access-point-guide-configure-ros-opencv-jetsons/` | none: 404 search on myzhar.tech |
 | `/blog/nvidia-jetson-tx1-devkit-is-here-and-its-a-monster/` | `/projects/myzharbot/myzharbot-v4/` |
@@ -98,12 +98,12 @@
 | `/blog/robobusiness-2015-program/` | `/events/2015/robobusiness-2015/` |
 | `/blog/robocontroller-v2-board-technofunding/` | `/projects/myzharbot/myzharbot-v2/` |
 | `/blog/ros-myzharbot-virtual-model-asus-xtion-pro-live/` | `/projects/myzharbot/myzharbot-v3/#seeing-in-3d` |
-| `/blog/ros-node-inemo-m1-discovery-almost-done/` | none: 404 search on myzhar.tech |
+| `/blog/ros-node-inemo-m1-discovery-almost-done/` | `/projects/myzharbot/myzharbot-v3/#the-imu-inemo-challenge` |
 | `/blog/ros-package-to-verify-the-status-of-the-dcdc-usb-power-converter/` | none: 404 search on myzhar.tech |
-| `/blog/ros-packages-renamed-according-to-a-new-name-convention/` | none: 404 search on myzhar.tech |
-| `/blog/ros-section-updated-node-drive-imu-inemo-m1-discovery/` | none: 404 search on myzhar.tech |
+| `/blog/ros-packages-renamed-according-to-a-new-name-convention/` | `/projects/myzharbot/myzharbot-v3/#software-overhaul-embracing-ros` |
+| `/blog/ros-section-updated-node-drive-imu-inemo-m1-discovery/` | `/projects/myzharbot/myzharbot-v3/#the-imu-inemo-challenge` |
 | `/blog/ros-working-on-driver-for-depthsense-ds325-camera/` | none: 404 search on myzhar.tech |
-| `/blog/rosinemo-m1-discovery-node-working/` | none: 404 search on myzhar.tech |
+| `/blog/rosinemo-m1-discovery-node-working/` | `/projects/myzharbot/myzharbot-v3/#the-imu-inemo-challenge` |
 | `/blog/sdk-modification-progress/` | none: 404 search on myzhar.tech |
 | `/blog/simple-talk-stereo-vision/` | none: 404 search on myzhar.tech |
 | `/blog/smartc-smart-thermal-camera-won-flir-lepton3-beaglebone-blue-challenge/` | `/projects/smartc/` |
