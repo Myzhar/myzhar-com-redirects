@@ -48,7 +48,7 @@ JS = """(function () {
     try {
       window.goatcounter.count({
         path: 'myzhar.com' + old,
-        title: 'Old myzhar.com URL -> ' + (to !== null ? to : 'not found'),
+        title: 'Old myzhar.com URL -> ' + (to !== null ? to : (key === null ? 'same path' : 'not found')),
         referrer: document.referrer,
         event: true
       });

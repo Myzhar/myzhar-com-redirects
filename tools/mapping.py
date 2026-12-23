@@ -104,3 +104,19 @@ M["software"] = MB
 ROOT = {"about": "/about/", "projects": "/projects/", "tutorials": "/tutorials/",
         "events": "/events/", "contact": "/contact/", "contacts": "/contact/",
         "privacy": "/privacy/", "posts": "/posts/", "tags": "/tags/", "categories": "/categories/"}
+
+# Missing addresses found in GoatCounter ("not found" events), December 2026
+INEMO = V3 + "#the-imu-inemo-challenge"
+M["rosinemo-m1-discovery-node-working"] = INEMO
+M["ros-node-inemo-m1-discovery-almost-done"] = INEMO
+M["ros-section-updated-node-drive-imu-inemo-m1-discovery"] = INEMO
+M["myzharbot-chosen-inemo-challenge"] = INEMO
+M["ros-packages-renamed-according-to-a-new-name-convention"] = V3 + "#software-overhaul-embracing-ros"
+M["new-website-section-dedicated-ros"] = "/tutorials/ros2/"
+M["added-the-electronics-section"] = "/tutorials/electronics/"
+M["added-mechanics-section"] = V3 + "#how-it-was-built"
+M["added-guide-compile-openni2-nvidia-jetson-tk1"] = V3 + "#seeing-in-3d"
+M["nvidia-jetson-orin-nano"] = "/posts/jetson_orin_nano_2_announced/"
+# Photo attachment pages from 30 April 2015 (RoboBusiness 2015 in Milan)
+M["wpid-20150430_160212-jpg"] = RB15
+M["wpid-20150430_103314-jpg"] = RB15
