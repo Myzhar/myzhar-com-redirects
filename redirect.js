@@ -18,7 +18,10 @@
   }
   if (key === null && Object.prototype.hasOwnProperty.call(ROOT, top)) to = ROOT[top];
   // No related page: keep the old path, so the myzhar.tech 404 page searches for its words
-  var dest = 'https://myzhar.tech' + (to !== null ? to : old);
+  // Same path on myzhar.tech: add the trailing slash, so Google doesn't see one more redirect
+  var same = old;
+  if (!/\/$/.test(same) && !/\.[A-Za-z0-9]+$/.test(same)) same += '/';
+  var dest = 'https://myzhar.tech' + (to !== null ? to : same);
   var done = false;
   function go() { if (!done) { done = true; location.replace(dest); } }
   // Count the old address in GoatCounter (as an event), with the original referrer
