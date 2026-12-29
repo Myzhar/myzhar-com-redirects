@@ -120,3 +120,9 @@ M["nvidia-jetson-orin-nano"] = "/posts/jetson_orin_nano_2_announced/"
 # Photo attachment pages from 30 April 2015 (RoboBusiness 2015 in Milan)
 M["wpid-20150430_160212-jpg"] = RB15
 M["wpid-20150430_103314-jpg"] = RB15
+
+# Missing addresses found in GoatCounter ("not found" events), 29 December 2026
+M["wpid-20150430_171918-jpg"] = RB15
+M["android-development-has-started"] = V2 + "#software-development"
+M["jetson-xavier-and-nvidia-continues-to-surprise-the-world"] = V5 + "#the-starting-points-2021"
+M["nvidia-xavier-nx"] = V5 + "#the-starting-points-2021"
