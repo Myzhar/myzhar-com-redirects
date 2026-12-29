@@ -11,7 +11,7 @@
 | `/blog/added-guide-compile-openni2-nvidia-jetson-tk1/` | `/projects/myzharbot/myzharbot-v3/#seeing-in-3d` |
 | `/blog/added-mechanics-section/` | `/projects/myzharbot/myzharbot-v3/#how-it-was-built` |
 | `/blog/added-the-electronics-section/` | `/tutorials/electronics/` |
-| `/blog/android-development-has-started/` | none: 404 search on myzhar.tech |
+| `/blog/android-development-has-started/` | `/projects/myzharbot/myzharbot-v2/#software-development` |
 | `/blog/another-brain-myzharbot/` | none: 404 search on myzhar.tech |
 | `/blog/asus-xtion-pro-added-ros-nvidia-jetson-tk1/` | `/projects/myzharbot/myzharbot-v3/#seeing-in-3d` |
 | `/blog/asus-xtion-pro-live-3d-rgb-d-2d-laserscan-simulation/` | `/projects/myzharbot/myzharbot-v3/#seeing-in-3d` |
@@ -46,7 +46,7 @@
 | `/blog/interview-myzharbot-radio-stonata/` | `/about/#press-and-mentions` |
 | `/blog/jetson-fever-control-application-against-covid19/` | `/tutorials/electronics/flir-lepton-on-jetson/` |
 | `/blog/jetson-nano-with-flir-lepton3/` | `/tutorials/electronics/flir-lepton-on-jetson/` |
-| `/blog/jetson-xavier-and-nvidia-continues-to-surprise-the-world/` | none: 404 search on myzhar.tech |
+| `/blog/jetson-xavier-and-nvidia-continues-to-surprise-the-world/` | `/projects/myzharbot/myzharbot-v5/#the-starting-points-2021` |
 | `/blog/joining-unav-project-done/` | none: 404 search on myzhar.tech |
 | `/blog/latest-news/` | `/posts/` |
 | `/blog/made-qt-5-2-1-ready-pandaboard-es/` | none: 404 search on myzhar.tech |
@@ -87,7 +87,7 @@
 | `/blog/nvidia-jetson-tx1-access-point-guide-configure-ros-opencv-jetsons/` | none: 404 search on myzhar.tech |
 | `/blog/nvidia-jetson-tx1-devkit-is-here-and-its-a-monster/` | `/projects/myzharbot/myzharbot-v4/` |
 | `/blog/nvidia-offer-jetson-tk1-devkit-50-off/` | none: 404 search on myzhar.tech |
-| `/blog/nvidia-xavier-nx/` | none: 404 search on myzhar.tech |
+| `/blog/nvidia-xavier-nx/` | `/projects/myzharbot/myzharbot-v5/#the-starting-points-2021` |
 | `/blog/officine-robotiche-2015-is-ready-to-start/` | `/events/2015/officine-robotiche-2015/` |
 | `/blog/pid-tuner-v0-1-available/` | none: 404 search on myzhar.tech |
 | `/blog/power-distribution-board-sent-pcb-service/` | `/projects/myzharbot/myzharbot-v1/#from-perfboard-to-pcb` |
